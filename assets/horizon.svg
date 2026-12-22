@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="titre">
+ <title id="titre">Abrasive-Lawliet · Deux as et un coupé sur la route au crépuscule</title>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#121935"/><stop offset=".39" stop-color="#3d355b"/><stop offset=".7" stop-color="#f27f79"/><stop offset="1" stop-color="#ffc38d"/>
+  </linearGradient>
+  <linearGradient id="night">
+   <stop stop-color="#0b1329"/><stop offset=".45" stop-color="#0b1329"/><stop offset=".66" stop-color="#0b1329" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sunset" gradientUnits="userSpaceOnUse" x1="0" y1="30" x2="0" y2="220">
+   <stop stop-color="#ffe4a0"/><stop offset="1" stop-color="#ff796e"/>
+  </linearGradient>
+  <linearGradient id="paint" x2="0.22" y2="1">
+   <stop stop-color="#f1ffed"/><stop offset=".44" stop-color="#6ff2db"/><stop offset="1" stop-color="#1bacae"/>
+  </linearGradient>
+  <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+  <clipPath id="sun"><circle cx="963" cy="145" r="115"/></clipPath>
+  <g id="wheel">
+   <circle r="34" fill="#060b1e"/><circle r="23" fill="#18263e" stroke="#51647b" stroke-width="2"/>
+   <path d="M-20 0H20 M0-20V20 M-14-14L14 14 M-14 14L14-14" stroke="#060b1e" stroke-width="6"/>
+   <circle r="8" fill="#060b1e"/><circle r="4" fill="#8deedd"/>
+  </g>
+  <path id="ace" fill-rule="evenodd" d="M0 24 8 0H14L22 24H16L14.5 19H7L5.5 24ZM8.5 14H13L11 6Z"/>
+  <path id="spade" d="M0-32C7-21 29-8 29 6A15 15 0 0 1 4 17Q5 26 13 32H-13Q-5 26-4 17A15 15 0 0 1-29 6C-29-8-7-21 0-32Z"/>
+  <path id="heart" d="M0 29C-6 21-30 6-30-10C-30-29-9-33 0-19C9-33 30-29 30-10C30 6 6 21 0 29Z"/>
+ </defs>
+ <g clip-path="url(#frame)">
+  <rect width="1200" height="320" fill="url(#sky)"/>
+  <path d="M960 17v93m0 4v13m0 5v10m0 6v8m0 7v7m0 8v6m0 10v5m0 10v5" stroke="url(#sunset)" stroke-width="245" clip-path="url(#sun)"/>
+  <path fill="#623f61" d="m604 181 112-66 63 28 74-46 72 69 67-22 44 14 95-71 69 38v155H604Z"/>
+  <path fill="#392f54" d="m612 196 168-40 40-30 90 55 42-11 60 14 54-39 33 8 101-83v196H612Z"/>
+  <path fill="#191f3e" d="m520 161 107-78 133 119 108-36 104 48 137-45 91-50v201H520Z"/>
+  <path d="M500 223 1200 212V320H500Z" fill="#0b1329"/>
+  <path d="m560 262 640-27v4zm53 55 587-44v10z" fill="#454568"/>
+  <path d="m756 320 444-28v7z" fill="#ff9e7c"/>
+  <rect width="1200" height="320" fill="url(#night)"/>
+  <g fill="#fff2d6"><circle cx="558" cy="66" r="1.5"/><circle cx="699" cy="26" r="1"/><circle cx="839" cy="53" r="2"/><circle cx="1105" cy="53" r="1.5"/><circle cx="1140" cy="21" r="1"/><circle cx="797" cy="88" r="1.2"/><path d="m799 23 1.5 7 6.5 1-6.5 1-1.5 7-1.5-7-6.5-1 6.5-1z"/></g>
+  <g transform="translate(550 104) rotate(-17)" fill="#12203b">
+   <rect width="135" height="185" rx="12" fill="#fff3db"/>
+   <use href="#ace" x="12" y="13"/><use href="#spade" transform="translate(23 50) scale(.31)"/>
+   <use href="#spade" transform="translate(68 95) scale(1.2)"/>
+  </g>
+  <g transform="translate(671 65) rotate(9)" fill="#ef535e">
+   <rect x="-5" y="2" width="139" height="188" rx="14" fill="#101932" opacity=".3"/>
+   <rect width="135" height="185" rx="12" fill="#fff7e7"/>
+   <use href="#ace" x="12" y="13"/><use href="#heart" transform="translate(23 50) scale(.31)"/>
+   <use href="#heart" transform="translate(68 94) scale(1.2)"/>
+   <use href="#ace" transform="translate(123 172) rotate(180)"/><use href="#heart" transform="translate(112 135) rotate(180) scale(.31)"/>
+  </g>
+  <g transform="translate(741 144)">
+   <ellipse cx="198" cy="120" rx="210" ry="12" fill="#040818"/>
+   <path d="M-17 63H22M-36 70H6M-10 78H32" stroke="#fc6569" stroke-width="3"/>
+   <path d="M12 61 2 50H53L54 57Z" fill="#4fcdbf"/>
+   <path d="M7 64 49 55 134 16Q149 9 202 11Q230 11 246 20L314 54 375 65Q396 70 401 82L407 102 385 111H18L-1 99 4 82Z" fill="url(#paint)"/>
+   <path d="M6 80 205 87 285 77 400 82 407 102 385 111H18L-1 99Z" fill="#127886"/>
+   <path d="M32 103 220 100 265 84 232 105 27 109ZM391 93H406L412 107H372Z" fill="#0d364d"/>
+   <path d="M87 54 141 21Q160 13 210 17Q229 17 246 26L292 53Z" fill="#0b1730"/>
+   <path d="m124 51 24-27 28-4-10 31zM232 22 246 28 285 50H266Z" fill="#364568"/>
+   <path d="m173 17-11 39h9l8-39z" fill="#6de5ce"/>
+   <path d="M261 50q-1-10 15-10l5 8-11 6h-9z" fill="#0d364d"/>
+   <path d="m2 64 40-2-9 12H5Z" fill="#ff495d"/><path d="M4 67H35" stroke="#ffceb1" stroke-width="3"/>
+   <path d="M368 70 395 75 402 84H384Z" fill="#fff2bb"/>
+   <path d="m403 81 74-12v26z" fill="#ffdc8c" opacity=".26"/>
+   <path d="M111 64H276M309 56 376 67" stroke="#d7ffec" stroke-width="2"/>
+   <path d="M187 70h16" stroke="#16445c" stroke-width="4" stroke-linecap="round"/>
+   <path d="M34 111Q34 54 76 54T118 111ZM280 111Q280 54 322 54T364 111Z" fill="#071125"/>
+   <use href="#wheel" x="76" y="93"/><use href="#wheel" x="322" y="93"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif">
+   <path d="M57 69h36m6 0h8" stroke="#75efdb" stroke-width="5"/>
+   <text x="121" y="76" fill="#75efdb" font-size="19" font-weight="bold" letter-spacing="4">SIMULATIONS</text>
+   <text x="51" y="169" fill="#fff6e8" font-size="82" font-weight="bold" letter-spacing="-4">Abrasive-<tspan x="51" dy="79">Lawliet</tspan></text>
+  </g>
+ </g>
+</svg>
