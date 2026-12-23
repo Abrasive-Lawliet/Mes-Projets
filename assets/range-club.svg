@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="Arial, sans-serif" fill="#eff5ff">
+<title>Gain du tapis avec 87o en petite blinde selon la fréquence de call adverse</title>
+<rect width="1000" height="340" rx="20" fill="#101a29"/>
+<g font-weight="bold" font-size="29"><rect x="34" y="26" width="49" height="64" rx="6" fill="white"/><rect x="89" y="26" width="49" height="64" rx="6" fill="white"/><text x="42" y="68" fill="#101a29">8♠</text><text x="97" y="68" fill="#d43252">7♥</text><text x="166" y="54">Tapis ou fold en petite blinde ?</text></g>
+<g fill="#acbed5" font-size="18"><text x="166" y="82">10 BB  ·  6-max  ·  Sans ante  ·  Quatre joueurs ont passé</text>
+<text x="35" y="133">Grosse blinde</text><text x="260" y="133">Call</text><text x="445" y="133">Gain moyen du tapis vs fold (BB)</text><text x="862" y="133">Décision</text></g>
+<path d="M35 145H965 M580 145V316" stroke="#51647c"/>
+<g transform="translate(0 182)" font-size="21"><text x="35">Serrée</text><text x="260">20,5 %</text><g fill="#57e4b7" font-weight="bold"><rect x="580" y="-17" width="151" height="20" rx="4"/><text x="741">+0,63</text><text x="862">Tapis</text></g></g><g transform="translate(0 238)" font-size="21"><text x="35">Référence</text><text x="260">37,3 %</text><g fill="#57e4b7" font-weight="bold"><rect x="580" y="-17" width="21" height="20" rx="4"/><text x="611">+0,09</text><text x="862">Tapis</text></g></g><g transform="translate(0 294)" font-size="21"><text x="35">Paie souvent</text><text x="260">57,8 %</text><g fill="#ff91a3" font-weight="bold"><rect x="449" y="-17" width="131" height="20" rx="4"/><text x="381">−0,55</text><text x="862">Fold</text></g></g></svg>
