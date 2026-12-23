@@ -16,4 +16,12 @@ Dans ce jeu de stratégie industrielle, on dirige un constructeur automobile sur
 
 ![Automotive Simulator V6.3 · Tableau de bord de Matra au premier semestre 2007](assets/direction.png)
 
-Les deux projets fonctionnent hors ligne dans un navigateur, chacun dans un seul fichier HTML.
+## Range Club
+
+**Avec 8 et 7 dépareillés en petite blinde, faut-il faire tapis si la grosse blinde paie souvent ?**
+
+J’ai conçu un outil d’entraînement préflop pour les tournois à six joueurs. On peut rejouer la même main contre plusieurs profils simulés, comparer chaque décision à une stratégie de référence et revoir ses erreurs. Dans cet exemple, seul le comportement de la grosse blinde change.
+
+![Range Club · À 10 BB, le gain moyen du tapis avec 87o passe de +0,63 à −0,55 BB quand la grosse blinde paie plus souvent.](assets/range-club.svg)
+
+Les trois projets fonctionnent hors ligne dans un navigateur, chacun dans un seul fichier HTML.
